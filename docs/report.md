@@ -1,16 +1,6 @@
-# Bandi attivi — aggiornamento del 29/11/2026
+# Bandi attivi — aggiornamento del 30/11/2026
 
-10 bandi attivi, 0 nuovi oggi. Ordinati per pertinenza.
-
-## [Visualizza i documenti (117074)](https://www.sardegnaricerche.it/index.php?xsl=558&tipodoc=3&esito=0&scaduti=0&s=13&v=9&c=4200&c1=4200&id=117074&va=)
-
-- **Pertinenza:** 100/100 — Parole chiave trovate: architett, professionist, liberi professionisti, progettazione, energ, rigenerazione, PMI, digitalizzazione
-- **Ente / fonte:** Sardegna Ricerche - Bandi aperti
-- **Pubblicazione:** 26/06/2014 · **Apertura domande:** 06/07/2026 · **Scadenza:** 30/11/2026
-- **Chi può partecipare:** non determinato (analisi senza AI)
-- **Tipologia:** contributo a fondo perduto · **Fondo perduto:** si
-
-_Riassunto non disponibile._
+10 bandi attivi, 1 nuovi oggi. Ordinati per pertinenza.
 
 ## [Visualizza i documenti (116783)](https://www.sardegnaricerche.it/index.php?xsl=558&tipodoc=3&esito=0&scaduti=0&s=13&v=9&c=4200&c1=4200&id=116783&va=)
 
@@ -27,6 +17,16 @@ _Riassunto non disponibile._
 - **Pertinenza:** 100/100 — Parole chiave trovate: architett, professionist, liberi professionisti, progettazione, edilizia, energ, rigenerazione, PMI, micro impres, digitalizzazione
 - **Ente / fonte:** Sardegna Ricerche - Bandi aperti
 - **Pubblicazione:** 26/06/2014 · **Apertura domande:** 17/03/2026 · **Scadenza:** 31/03/2027
+- **Chi può partecipare:** non determinato (analisi senza AI)
+- **Tipologia:** contributo a fondo perduto · **Fondo perduto:** si
+
+_Riassunto non disponibile._
+
+## [Visualizza i documenti (115595)](https://www.sardegnaricerche.it/index.php?xsl=558&tipodoc=3&esito=0&scaduti=0&s=13&v=9&c=4200&c1=4200&id=115595&va=) 🆕
+
+- **Pertinenza:** 100/100 — Parole chiave trovate: professionist, liberi professionisti, progettazione, edilizia, energ, rigenerazione, PMI, micro impres
+- **Ente / fonte:** Sardegna Ricerche - Bandi aperti
+- **Pubblicazione:** 19/02/2024 · **Apertura domande:** 12/01/2026 · **Scadenza:** 31/03/2027
 - **Chi può partecipare:** non determinato (analisi senza AI)
 - **Tipologia:** contributo a fondo perduto · **Fondo perduto:** si
 
