@@ -1,4 +1,4 @@
-# Bandi attivi — aggiornamento del 22/12/2026
+# Bandi attivi — aggiornamento del 23/12/2026
 
 10 bandi attivi, 0 nuovi oggi. Ordinati per pertinenza.
 
@@ -26,7 +26,7 @@ _Riassunto non disponibile._
 
 - **Pertinenza:** 100/100 — Parole chiave trovate: architett, professionist, liberi professionisti, progettazione, edilizia, energ, rigenerazione, PMI, micro impres, digitalizzazione
 - **Ente / fonte:** Sardegna Ricerche - Bandi aperti
-- **Pubblicazione:** 26/06/2014 · **Apertura domande:** 17/03/2026 · **Scadenza:** 31/03/2027
+- **Pubblicazione:** 26/10/2012 · **Apertura domande:** 23/02/2026 · **Scadenza:** 31/03/2027
 - **Chi può partecipare:** non determinato (analisi senza AI)
 - **Tipologia:** contributo a fondo perduto · **Fondo perduto:** si
 
