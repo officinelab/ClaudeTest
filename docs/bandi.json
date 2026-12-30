@@ -503,11 +503,6 @@
     "analisi": "euristica",
     "documenti_letti": [
       {
-        "nome": "FAQ aggiornate al 30/09/2026 [file.pdf]",
-        "url": "https://www.sardegnaricerche.it/documenti/13_368_20261001101328.pdf",
-        "errore": null
-      },
-      {
         "nome": "Avviso pubblico [file.pdf]",
         "url": "https://www.sardegnaricerche.it/documenti/13_1109_20260113144706.pdf",
         "errore": null
@@ -538,8 +533,18 @@
         "errore": null
       },
       {
-        "nome": "Valutazione delle proposte pervenute aggiornata al 31/07/2026 [file.pdf]",
-        "url": "https://www.sardegnaricerche.it/documenti/13_368_20260921130449.pdf",
+        "nome": "FAQ aggiornate al 30/09/2026 [file.pdf]",
+        "url": "https://www.sardegnaricerche.it/documenti/13_368_20261001101328.pdf",
+        "errore": null
+      },
+      {
+        "nome": "Avviso pubblico: Sospensione delle fasi di precaricamento e invio delle domande [file.pdf]",
+        "url": "https://www.sardegnaricerche.it/documenti/13_1191_20261229153144.pdf",
+        "errore": null
+      },
+      {
+        "nome": "Elenco domande ammesse al 30.11.2026 [file.pdf]",
+        "url": "https://www.sardegnaricerche.it/documenti/13_1191_20261229153233.pdf",
         "errore": null
       }
     ]
