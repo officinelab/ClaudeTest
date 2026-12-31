@@ -1,4 +1,4 @@
-# Bandi attivi — aggiornamento del 30/12/2026
+# Bandi attivi — aggiornamento del 31/12/2026
 
 10 bandi attivi, 0 nuovi oggi. Ordinati per pertinenza.
 
