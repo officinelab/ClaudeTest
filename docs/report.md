@@ -1,4 +1,4 @@
-# Bandi attivi — aggiornamento del 01/01/2027
+# Bandi attivi — aggiornamento del 02/01/2027
 
 10 bandi attivi, 0 nuovi oggi. Ordinati per pertinenza.
 
